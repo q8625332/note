@@ -1,0 +1,157 @@
+{
+  "backed_up_at": "2026-12-15 10:13:58 +0800",
+  "workspace": {
+    "id": "1af4af71-9bbc-47f4-ba86-c9a0752f5234",
+    "name": "天庭",
+    "slug": "tianting",
+    "issue_prefix": "TIAN",
+    "description": "皇帝（用户）下达旨意的地方",
+    "repos": [
+      {
+        "url": "git@gitlab.lovense.cn:smart-control/remote-code.git"
+      },
+      {
+        "url": "git@gitlab.lovense.cn:web-front-end/control-link-app.git"
+      },
+      {
+        "url": "git@gitlab.lovense.cn:smart-control/remote-lovense-bond-admin.git"
+      },
+      {
+        "url": "git@gitlab.lovense.cn:smart-control/lovense-bond.git"
+      },
+      {
+        "url": "git@gitlab.lovense.cn:backends/openfire.git"
+      },
+      {
+        "url": "git@gitlab.lovense.cn:web-front-end/pc-client.git"
+      },
+      {
+        "url": "git@gitlab.lovense.cn:backends/remote_apps_module.git"
+      },
+      {
+        "url": "git@gitlab.lovense.cn:web-front-end/remote-admin.git"
+      },
+      {
+        "url": "git@gitlab.lovense.cn:apps-modules/remote-team-modules.git"
+      },
+      {
+        "url": "git@gitlab.lovense.cn:smart-control/remote-client.git"
+      },
+      {
+        "url": "git@gitlab.lovense.cn:web-front-end/remote-website.git"
+      },
+      {
+        "url": "git@gitlab.lovense.cn:activity_modules/ACTIVITY_MODULES.git"
+      },
+      {
+        "url": "git@gitlab.lovense.cn:smart-control/web/ai-companion-code.git"
+      },
+      {
+        "url": "git@gitlab.lovense.cn:web-front-end/ai-companion-front.git"
+      },
+      {
+        "url": "git@gitlab.lovense.cn:gfw-parent-all/gfw-parent-all.git"
+      },
+      {
+        "url": "git@gitlab.lovense.cn:fileauth/gfw-file-auth-center.git"
+      },
+      {
+        "description": "remote商城h5项目",
+        "url": "git@gitlab.lovense.cn:e-commerce-group/remote-mall-h5.git"
+      },
+      {
+        "description": "ljq笔记",
+        "url": "git@github.com:q8625332/note.git"
+      }
+    ]
+  },
+  "runtimes": [
+    {
+      "id": "c79b1094-9ffc-4510-843e-0553099526d6",
+      "name": "Codex (CHINAMI-Q3GQ03H)",
+      "custom_name": "丹霄公司的宿主智能体",
+      "provider": "codex",
+      "runtime_mode": "local",
+      "device_info": "CHINAMI-Q3GQ03H · codex-cli 0.164.0",
+      "launch_header": "codex app-server",
+      "visibility": "private"
+    },
+    {
+      "id": "35b39aeb-ab6b-4148-9a75-0b89a640fb7d",
+      "name": "Hermes (CHINAMI-Q3GQ03H)",
+      "custom_name": "丹霄公司的宿主智能体",
+      "provider": "hermes",
+      "runtime_mode": "local",
+      "device_info": "CHINAMI-Q3GQ03H · 0.18.0",
+      "launch_header": "hermes acp",
+      "visibility": "private"
+    },
+    {
+      "id": "bdb54b14-5e74-45d1-ae5b-641e283ceb0f",
+      "name": "Claude (codespaces-7411e2)",
+      "custom_name": null,
+      "provider": "claude",
+      "runtime_mode": "local",
+      "device_info": "codespaces-7411e2 · 2.1.322 (Claude Code)",
+      "launch_header": "claude (stream-json)",
+      "visibility": "private"
+    },
+    {
+      "id": "f8c63e2d-e349-49a3-89d5-0d665c2e495d",
+      "name": "Antigravity (CHINAMI-Q3GQ03H)",
+      "custom_name": "丹霄公司的宿主智能体",
+      "provider": "antigravity",
+      "runtime_mode": "local",
+      "device_info": "CHINAMI-Q3GQ03H · 1.5.30",
+      "launch_header": "agy -p (non-interactive)",
+      "visibility": "private"
+    }
+  ],
+  "workspace_mcp_library": [
+    {
+      "id": "be167901-5776-4f89-a9ff-4afeb1d5e11b",
+      "name": "app-build-mcp",
+      "transport": "http"
+    },
+    {
+      "id": "5fe91231-1f06-4f1f-affc-1558992f677b",
+      "name": "app-jenkins-pack",
+      "transport": "http"
+    },
+    {
+      "id": "d5e0abe2-05b0-4aef-8aa1-b49249dc7461",
+      "name": "dingtalk-docs",
+      "transport": "http"
+    },
+    {
+      "id": "3a6c6cd6-2f47-423e-9bc6-679748f9913b",
+      "name": "edge-devtools",
+      "transport": "stdio"
+    },
+    {
+      "id": "71f5187c-81ec-4a60-8f58-11716b380c27",
+      "name": "eye-stats",
+      "transport": "http"
+    },
+    {
+      "id": "481b09a3-34dc-4dc4-b746-be22127c587e",
+      "name": "figma",
+      "transport": "http"
+    },
+    {
+      "id": "2c849e39-dff2-4826-bac2-b1a90003c724",
+      "name": "lease-host-mcp",
+      "transport": "http"
+    },
+    {
+      "id": "401cc2ee-df08-460f-81dc-d5ec3048bd9a",
+      "name": "lease-mobile-mcp",
+      "transport": "http"
+    },
+    {
+      "id": "1de97ec4-3d40-484b-9d78-3888b95c288d",
+      "name": "task-manage",
+      "transport": "http"
+    }
+  ]
+}
